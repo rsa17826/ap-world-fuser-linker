@@ -22,7 +22,11 @@
           inherit system;
         };
 
-        pythonEnv = pkgs.python312.withPackages (ps: with ps; [ fusepy ]);
+        pythonEnv = pkgs.python312.withPackages (
+          ps: with ps; [
+            fusepy
+          ]
+        );
 
       in
       {

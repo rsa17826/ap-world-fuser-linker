@@ -1,0 +1,36 @@
+name: p{NUMBER}
+game: MathQuest
+MathQuest:
+  progression_balancing: 50
+  accessibility: 0
+  local_items: []
+  non_local_items: []
+  start_inventory: {}
+  start_hints: []
+  start_location_hints: []
+  exclude_locations: []
+  priority_locations: []
+  item_links: []
+  plando_items: []
+  allow_collecting_from: 1
+  item_rando: true
+  entrance_rando: false
+  final_boss: true
+  death_link: true
+  each_quest_is_a_check: false
+  allow_clips: {}
+  all_quests_maxed: false
+  del_del: 0
+  spawn_random_enemies: 70
+  nothing: 10
+  progressive_weapons: true
+  progressive_armor: true
+  progressive_magic: false
+  infinite_gold: false
+  infinite_keys: false
+  filler_gold: 30
+  infinite_aurastones: false
+  no_power_reqs: true
+  poison: 30
+  confusion: 30
+  infinite_bombs: false

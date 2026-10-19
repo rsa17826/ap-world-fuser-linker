@@ -1,0 +1,18 @@
+name: p{NUMBER}
+game: papa-louie-2
+papa-louie-2:
+  progression_balancing: 50
+  accessibility: 0
+  local_items: []
+  non_local_items: []
+  start_inventory: {}
+  start_hints: []
+  start_location_hints: []
+  exclude_locations: []
+  priority_locations: []
+  item_links: []
+  plando_items: []
+  allow_collecting_from: 1
+  death_link: true
+  all_levels_complete: true
+  all_achievements: false

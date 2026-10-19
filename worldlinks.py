@@ -76,7 +76,7 @@ class WorldLinks(Operations):
 
 
   def world_dirs(self):
-    return [d for d in os.listdir(self.base) if not d.startswith((".", "_")) and os.path.isdir(os.path.join(self.base, d))]
+    return [d for d in os.listdir(self.base) if not d.startswith((".", "_", "mathquest", "generic", "logic_test")) and os.path.isdir(os.path.join(self.base, d))]
 
   def is_link(self, path):
     parts = path.strip("/").split("/")

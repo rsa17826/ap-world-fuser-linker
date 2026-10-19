@@ -1,0 +1,19 @@
+name: p{NUMBER}
+game: Vex2
+Vex2:
+  progression_balancing: 50
+  accessibility: 0
+  local_items: []
+  non_local_items: []
+  start_inventory: {}
+  start_hints: []
+  start_location_hints: []
+  exclude_locations: []
+  priority_locations: []
+  item_links: []
+  plando_items: []
+  allow_collecting_from: 1
+  all_stages_complete: true
+  weight_early_checks: true
+  all_achievements: false
+  death_link: true
