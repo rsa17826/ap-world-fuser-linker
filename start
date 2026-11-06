@@ -1,0 +1,2 @@
+#!/usr/bin/env sh
+./worldlinks.py worldlinks.conf ~/projects/MultiworldGG/worlds/

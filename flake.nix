@@ -32,7 +32,7 @@
       {
         devShells = {
           default = pkgs.mkShell {
-            buildInputs = with pkgs; [
+            buildInputs = [
               pythonEnv
             ];
           };
