@@ -27,10 +27,11 @@ MathQuest:
   progressive_armor: true
   progressive_magic: false
   infinite_gold: false
+  battle_loot_mult: 1
   infinite_keys: false
   filler_gold: 30
   infinite_aurastones: false
-  no_power_reqs: true
+  no_power_reqs: false
   poison: 30
   confusion: 30
   infinite_bombs: false
