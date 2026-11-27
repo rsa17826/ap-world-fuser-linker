@@ -47,7 +47,7 @@ def main():
       defaults[option_name] = yaml_value(option.default)
 
     output = {
-      "name": "p{NUMBER}",
+      "name": "nyix",
       "game": world_type.game,
       world_type.game: defaults,
     }
