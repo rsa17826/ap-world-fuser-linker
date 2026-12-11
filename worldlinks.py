@@ -193,10 +193,18 @@ class WorldLinks(Operations):
     os.fsync(fh)
 
 
+import subprocess
+
 if __name__ == "__main__":
   conf_path, mountpoint = sys.argv[1], sys.argv[2]
   base, store, links = parse_conf(conf_path)
   if not os.path.isdir(base):
     raise FileNotFoundError(f"base directory does not exist: {base}")
 
-  FUSE(WorldLinks(base, store, links), mountpoint, foreground=True, nothreads=True, allow_other=False)
+  FUSE(
+    WorldLinks(base, store, links),
+    mountpoint,
+    foreground=True,
+    nothreads=True,
+    allow_other=False,
+  )
