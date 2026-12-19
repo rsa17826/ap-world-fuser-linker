@@ -15,3 +15,5 @@ blinx:
   allow_collecting_from: 1
   death_link: true
   all_levels_complete: true
+  infinite_gold: true
+  specific_time_controls: false
